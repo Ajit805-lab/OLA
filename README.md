@@ -78,7 +78,9 @@
     
     Lowest Rating: Whitefield (2.47).
     
-    Observation: Longer distance rides (Whitefield, Varthur) don’t necessarily mean higher ratings → possible dissatisfaction in long routes (traffic, cost).
+    Observation: Longer distance rides (Whitefield, Varthur) don’t necessarily mean higher ratings → 
+    
+    possible dissatisfaction in long routes (traffic, cost).
 
 # Rides per Day
 
